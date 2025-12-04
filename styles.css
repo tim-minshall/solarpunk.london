@@ -1,5 +1,20 @@
+@font-face {
+  font-family: Cowboy;
+  src: url(cowboy_hippie_pro.otf);
+}
+
+@font-face {
+  font-family: Cascadia;
+  src: url(cascadia.ttf);
+}
+
 body{
     background-color: yellow;
     height: 100%;
     width: 100%;
+    font-family: Cascadia;
+}
+
+h1{
+font-family: Cowboy;
 }

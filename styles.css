@@ -8,13 +8,17 @@
   src: url(cascadia.ttf);
 }
 
-body{
+body {
     background-color: yellow;
     height: 100%;
     width: 100%;
     font-family: Cascadia;
 }
 
-h1{
-font-family: Cowboy;
+h1 {
+    font-family: Cowboy;
+}
+
+.logo {
+    width: 100px;
 }
